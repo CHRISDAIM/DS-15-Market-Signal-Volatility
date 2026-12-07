@@ -1,0 +1,87 @@
+{
+  "held_out_months": 670,
+  "feature_period": [
+    "1971-01",
+    "2026-10"
+  ],
+  "walk_forward": "239 preceding known outcomes in a rolling 240-row window. Fixed ridge hyperparameter, lagged features only. Forecast is for next month.",
+  "volatility_proxy_mae": {
+    "ridge_abs_return": 0.016971851202048346,
+    "historical_abs_return": 0.017599555722418458
+  },
+  "volatility_regimes": {
+    "predicted_high_volatility_n": 141,
+    "mean_realized_abs_return_when_high": 0.03609114392123859,
+    "mean_realized_abs_return_other_later_months": 0.02402339465903291
+  },
+  "strategy_cost_comparison": {
+    "0 bps": {
+      "long_flat_ridge": {
+        "annualized_growth_proxy": 0.08655448005792477,
+        "annualized_volatility": 0.10632141667008593,
+        "max_drawdown": -0.37418435858471777,
+        "turnover": 153.0
+      },
+      "momentum_12": {
+        "annualized_growth_proxy": 0.08269338164801066,
+        "annualized_volatility": 0.0960144063958082,
+        "max_drawdown": -0.2562234365513054,
+        "turnover": 33.0
+      },
+      "passive": {
+        "annualized_growth_proxy": 0.08141423590104568,
+        "annualized_volatility": 0.1247540300624615,
+        "max_drawdown": -0.5082485743605729,
+        "turnover": 1.0
+      }
+    },
+    "25 bps": {
+      "long_flat_ridge": {
+        "annualized_growth_proxy": 0.07917909570468495,
+        "annualized_volatility": 0.10635388149331196,
+        "max_drawdown": -0.3911632726628407,
+        "turnover": 153.0
+      },
+      "momentum_12": {
+        "annualized_growth_proxy": 0.08110770028662184,
+        "annualized_volatility": 0.09598636942362501,
+        "max_drawdown": -0.2580828779599271,
+        "turnover": 33.0
+      },
+      "passive": {
+        "annualized_growth_proxy": 0.08136756421132207,
+        "annualized_volatility": 0.12474314946376552,
+        "max_drawdown": -0.5082485743605731,
+        "turnover": 1.0
+      }
+    },
+    "100 bps": {
+      "long_flat_ridge": {
+        "annualized_growth_proxy": 0.05724385854389924,
+        "annualized_volatility": 0.10719462778048859,
+        "max_drawdown": -0.4396186327749658,
+        "turnover": 153.0
+      },
+      "momentum_12": {
+        "annualized_growth_proxy": 0.07634095356114723,
+        "annualized_volatility": 0.09612201502310046,
+        "max_drawdown": -0.26366120218579214,
+        "turnover": 33.0
+      },
+      "passive": {
+        "annualized_growth_proxy": 0.08122688272116152,
+        "annualized_volatility": 0.12471588746291637,
+        "max_drawdown": -0.5082485743605731,
+        "turnover": 1.0
+      }
+    }
+  },
+  "limitations": "Shiller monthly average price indices are not execution prices. Returns are research proxies excluding dividends, cash yield, fees other than stated turnover cost, and taxes. No timestamped vintage, intramonth microstructure, or live trading.",
+  "provenance": {
+    "market2.csv": {
+      "url": "https://raw.githubusercontent.com/datasets/s-and-p-500/master/data/data.csv",
+      "sha256": "fbc16004c823bea62372940ca733ead0a84a1f24d8a55862ef059f63551ecf1d",
+      "bytes": 125488
+    }
+  }
+}
